@@ -349,9 +349,9 @@ bool CPad::TargetJustDown() {
     return plugin::CallMethodAndReturn<bool, 0x4939D0, CPad *>(this);
 }
 
-// Converted from thiscall void CPad::Update(void) 0x492C70 
-void CPad::Update() {
-    plugin::CallMethod<0x492C70, CPad *>(this);
+// Converted from thiscall void CPad::Update(int padNumber) 0x492C70
+void CPad::Update(int padNumber) {
+    plugin::CallMethod<0x492C70, CPad *, int>(this, padNumber);
 }
 
 // Converted from thiscall void CPad::UpdateMouse(void) 0x491CA0 

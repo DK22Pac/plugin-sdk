@@ -118,7 +118,7 @@ public:
     static void StopPadsShaking();
     void StopShaking(short arg0);
     bool TargetJustDown();
-    void Update();
+    void Update(int padNumber);
     void UpdateMouse();
     static void UpdatePads();
     bool WeaponJustDown();
