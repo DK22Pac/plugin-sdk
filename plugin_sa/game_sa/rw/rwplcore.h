@@ -517,8 +517,10 @@ RwFastRealToUInt32Inline(RwReal x)
 {
     RwUInt32 res;
 
-    __asm FLD DWord Ptr[x];
-    __asm FISTP DWord Ptr[res];
+    __asm {
+        fld dword ptr [x]
+        fistp dword ptr [res]
+    }
     
     return(res);
 }
